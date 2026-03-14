@@ -1,0 +1,31 @@
+.root {
+    -fx-background-color: linear-gradient(
+        from 0% 0% to 100% 100%,
+        #ff4dc4 0%,
+        #3b4dff 35%,
+        #7b3cff 70%,
+        #ff4dc4 100%
+    );
+}
+
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.viewport {
+    -fx-background-color: transparent;
+}
+
+.content {
+    -fx-background-color: transparent;
+}
+
+.vbox {
+    -fx-background-color: transparent;
+}
